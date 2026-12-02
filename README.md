@@ -201,6 +201,14 @@ I'm a **Software Engineer and AI Researcher** interested in building intelligent
 
 Projects automatically ranked by their latest push activity.
 
+### 🔒 CropID-UM6P (Private)
+
+No description provided.
+
+- **Language:** TypeScript
+- **Last push:** 2026-12-01 11:09 UTC
+- **Visibility:** Private
+
 ### 🚀 [deep-learning-tablet-labs](https://github.com/ylamkhan/deep-learning-tablet-labs)
 
 No description provided.
@@ -215,14 +223,6 @@ No description provided.
 
 - **Language:** TeX
 - **Last push:** 2026-11-28 13:59 UTC
-- **Visibility:** Private
-
-### 🔒 -Drone_de_surveillance_intelligent (Private)
-
-No description provided.
-
-- **Language:** Python
-- **Last push:** 2026-11-27 17:52 UTC
 - **Visibility:** Private
 
 <!-- FEATURED-PROJECTS:END -->

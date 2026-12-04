@@ -201,12 +201,20 @@ I'm a **Software Engineer and AI Researcher** interested in building intelligent
 
 Projects automatically ranked by their latest push activity.
 
+### 🔒 -Drone_de_surveillance_intelligent (Private)
+
+No description provided.
+
+- **Language:** Python
+- **Last push:** 2026-12-04 17:48 UTC
+- **Visibility:** Private
+
 ### 🚀 [maskrcnn-comptage-objets](https://github.com/ylamkhan/maskrcnn-comptage-objets)
 
 Segmentation d'instances avec Mask R-CNN sous MATLAB : comptage d'objets (Penn-Fudan, COCO)
 
 - **Language:** HTML
-- **Last push:** 2026-12-03 16:33 UTC
+- **Last push:** 2026-12-04 12:29 UTC
 - **Visibility:** Public
 
 ### 🔒 CropID-UM6P (Private)
@@ -216,14 +224,6 @@ No description provided.
 - **Language:** TypeScript
 - **Last push:** 2026-12-01 11:09 UTC
 - **Visibility:** Private
-
-### 🚀 [deep-learning-tablet-labs](https://github.com/ylamkhan/deep-learning-tablet-labs)
-
-No description provided.
-
-- **Language:** Jupyter Notebook
-- **Last push:** 2026-11-30 20:58 UTC
-- **Visibility:** Public
 
 <!-- FEATURED-PROJECTS:END -->
 

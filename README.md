@@ -201,6 +201,14 @@ I'm a **Software Engineer and AI Researcher** interested in building intelligent
 
 Projects automatically ranked by their latest push activity.
 
+### 🔒 CropID-UM6P (Private)
+
+No description provided.
+
+- **Language:** TypeScript
+- **Last push:** 2026-12-08 17:25 UTC
+- **Visibility:** Private
+
 ### 🔒 -Drone_de_surveillance_intelligent (Private)
 
 No description provided.
@@ -216,14 +224,6 @@ Segmentation d'instances avec Mask R-CNN sous MATLAB : comptage d'objets (Penn-F
 - **Language:** HTML
 - **Last push:** 2026-12-04 12:29 UTC
 - **Visibility:** Public
-
-### 🔒 CropID-UM6P (Private)
-
-No description provided.
-
-- **Language:** TypeScript
-- **Last push:** 2026-12-01 11:09 UTC
-- **Visibility:** Private
 
 <!-- FEATURED-PROJECTS:END -->
 

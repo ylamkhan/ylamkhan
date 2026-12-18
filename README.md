@@ -201,6 +201,14 @@ I'm a **Software Engineer and AI Researcher** interested in building intelligent
 
 Projects automatically ranked by their latest push activity.
 
+### 🔒 -Drone_de_surveillance_intelligent (Private)
+
+No description provided.
+
+- **Language:** Python
+- **Last push:** 2026-12-18 19:03 UTC
+- **Visibility:** Private
+
 ### 🔒 spes (Private)
 
 No description provided.
@@ -215,14 +223,6 @@ No description provided.
 
 - **Language:** TypeScript
 - **Last push:** 2026-12-08 17:25 UTC
-- **Visibility:** Private
-
-### 🔒 -Drone_de_surveillance_intelligent (Private)
-
-No description provided.
-
-- **Language:** Python
-- **Last push:** 2026-12-04 17:48 UTC
 - **Visibility:** Private
 
 <!-- FEATURED-PROJECTS:END -->

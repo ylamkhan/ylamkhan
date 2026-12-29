@@ -201,12 +201,20 @@ I'm a **Software Engineer and AI Researcher** interested in building intelligent
 
 Projects automatically ranked by their latest push activity.
 
+### 🚀 [crop_maping](https://github.com/ylamkhan/crop_maping)
+
+No description provided.
+
+- **Language:** Not specified
+- **Last push:** 2026-12-28 16:43 UTC
+- **Visibility:** Public
+
 ### 🔒 -Drone_de_surveillance_intelligent (Private)
 
 No description provided.
 
 - **Language:** Python
-- **Last push:** 2026-12-18 19:03 UTC
+- **Last push:** 2026-12-28 16:40 UTC
 - **Visibility:** Private
 
 ### 🔒 spes (Private)
@@ -215,14 +223,6 @@ No description provided.
 
 - **Language:** JavaScript
 - **Last push:** 2026-12-17 23:23 UTC
-- **Visibility:** Private
-
-### 🔒 CropID-UM6P (Private)
-
-No description provided.
-
-- **Language:** TypeScript
-- **Last push:** 2026-12-08 17:25 UTC
 - **Visibility:** Private
 
 <!-- FEATURED-PROJECTS:END -->

@@ -201,6 +201,14 @@ I'm a **Software Engineer and AI Researcher** interested in building intelligent
 
 Projects automatically ranked by their latest push activity.
 
+### 🚀 [maskrcnn-comptage-objets](https://github.com/ylamkhan/maskrcnn-comptage-objets)
+
+Segmentation d'instances avec Mask R-CNN sous MATLAB : comptage d'objets (Penn-Fudan, COCO)
+
+- **Language:** HTML
+- **Last push:** 2026-12-31 17:42 UTC
+- **Visibility:** Public
+
 ### 🚀 [crop_maping](https://github.com/ylamkhan/crop_maping)
 
 No description provided.
@@ -215,14 +223,6 @@ No description provided.
 
 - **Language:** Python
 - **Last push:** 2026-12-28 16:40 UTC
-- **Visibility:** Private
-
-### 🔒 spes (Private)
-
-No description provided.
-
-- **Language:** JavaScript
-- **Last push:** 2026-12-17 23:23 UTC
 - **Visibility:** Private
 
 <!-- FEATURED-PROJECTS:END -->
